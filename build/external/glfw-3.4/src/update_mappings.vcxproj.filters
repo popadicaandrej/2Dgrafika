@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\2Dgrafika\build\CMakeFiles\b9170946de301d716d722088c34f3d54\update_mappings.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\2Dgrafika\external\glfw-3.4\src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\2Dgrafika\external\glfw-3.4\src\mappings.h.in">
+      <Filter>Header Files</Filter>
+    </None>
+    <None Include="C:\2Dgrafika\external\glfw-3.4\CMake\GenerateMappings.cmake" />
+    <None Include="C:\2Dgrafika\build\external\glfw-3.4\src\CMakeFiles\update_mappings" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{51461512-70C2-38C5-9CE1-CE622AD84901}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{31B54DF3-28BA-3E59-847C-E544A89BFBCC}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

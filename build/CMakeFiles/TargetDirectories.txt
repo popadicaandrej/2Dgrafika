@@ -1,0 +1,11 @@
+C:/2Dgrafika/build/CMakeFiles/KlimaApp.dir
+C:/2Dgrafika/build/CMakeFiles/INSTALL.dir
+C:/2Dgrafika/build/CMakeFiles/ALL_BUILD.dir
+C:/2Dgrafika/build/CMakeFiles/ZERO_CHECK.dir
+C:/2Dgrafika/build/external/glfw-3.4/CMakeFiles/uninstall.dir
+C:/2Dgrafika/build/external/glfw-3.4/CMakeFiles/INSTALL.dir
+C:/2Dgrafika/build/external/glfw-3.4/CMakeFiles/ALL_BUILD.dir
+C:/2Dgrafika/build/external/glfw-3.4/src/CMakeFiles/glfw.dir
+C:/2Dgrafika/build/external/glfw-3.4/src/CMakeFiles/update_mappings.dir
+C:/2Dgrafika/build/external/glfw-3.4/src/CMakeFiles/INSTALL.dir
+C:/2Dgrafika/build/external/glfw-3.4/docs/CMakeFiles/INSTALL.dir

@@ -1,0 +1,10 @@
+^C:\2DGRAFIKA\BUILD\CMAKEFILES\AD367F581C1BDCC2B65335A9CDAABA06\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/2Dgrafika -BC:/2Dgrafika/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/2Dgrafika/build/KlimaApp.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
